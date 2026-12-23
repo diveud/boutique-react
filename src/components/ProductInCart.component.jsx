@@ -2,7 +2,7 @@ import React from 'react';
 
 const ProductInCart = ({ item, onUpdate, onRemove, onSetQuantity }) => {
     const imagePath = require(`../data/${item.image}`);
-    const trash = require('../assets/images/poubelle.svg');
+    const trash = require('../assets/images/poubelle.jpg');
     const trashImg = trash.default;
     return (
         <div style={{ borderBottom: '1px solid #eee', padding: '10px 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>

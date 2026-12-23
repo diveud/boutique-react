@@ -41,4 +41,4 @@ App
 
 ## Contexte
 
-Projet individuel de L2 Informatique à l'Université de Lille (avril 2026), par David Kahak. Le sujet, la configuration Webpack et les feuilles de style de départ viennent du cours. Les images et la liste de produits ont été refaites pour cette version publique.
+Projet individuel de L2 Informatique à l'Université de Lille (avril 2026), par David Kahak. Le sujet, la configuration Webpack, les feuilles de style de départ, les images et la liste de produits viennent du cours.

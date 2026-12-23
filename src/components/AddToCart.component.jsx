@@ -1,7 +1,7 @@
 import React from 'react';
 
 const AddToCart = ({ product, onAdd }) => {
-    const addToCart = require('../assets/images/panier.svg')
+    const addToCart = require('../assets/images/panier.jpg')
     const addToCartImg = addToCart.default;
     const handleClick = () => {
         if (product.stock > 0) {

@@ -48,7 +48,7 @@ module.exports = {
             use: ['style-loader', 'css-loader'],
          },
          {
-            test: /\.(png|jpg|gif|svg)/i,
+            test: /\.(png|jpg|gif)/i,
             use: {
                loader: 'file-loader',
                options: {
@@ -62,7 +62,7 @@ module.exports = {
 
    plugins: [
       new webpack.ProgressPlugin(),
-      new FaviconsWebpackPlugin('src/favicon.svg'), 
+      new FaviconsWebpackPlugin('src/favicon.ico'), 
       new HtmlWebpackPlugin({
          template: path.resolve(__dirname, 'src', 'index.html'),
          filename: './index.html',
